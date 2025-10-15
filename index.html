@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUMCOM MIDLAB4</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <form class="form-container">
+        <fieldset class="fieldset">
+            <legend>Personal Information</legend>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age">
+        </fieldset>
+
+        <fieldset class="fieldset">
+            <legend>Preferences</legend>
+
+            <label>Gender</label>
+            <div class="options-group">
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="others"> Others</label>
+            </div>
+
+            <label>Interests</label>
+            <div class="options-group">
+                <label><input type="checkbox" name="interest" value="dev"> Web Development</label>
+                <label><input type="checkbox" name="interest" value="designer"> Web Designer</label>
+                <label><input type="checkbox" name="interest" value="secu"> Cyber Security</label>
+                <label><input type="checkbox" name="interest" value="edit"> Photo editor</label>
+                <label><input type="checkbox" name="interest" value="vids"> Video editor</label>
+                <label><input type="checkbox" name="interest" value="other"> other</label>
+                <textarea id="bio" name="bio" rows="4" placeholder="if other, please provide specific. "></textarea>
+            </div>
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="">Select Country</option>
+                <option value="philippines">Philippines</option>
+                <option value="usa">USA</option>
+                <option value="india">India</option>
+                <option value="canada">Canada</option>
+                <option value="africa">Africa</option>
+            </select>
+
+            <label for="bio">Short Bio</label>
+            <textarea id="bio" name="bio" rows="4" placeholder="Tell us more about yourself"></textarea>
+        </fieldset>
+
+        <div class="buttons">
+            <input type="reset" value="Reset" class="btn reset">
+            <input type="submit" value="Submit" class="btn submit">
+        </div>
+    </form>
+
+</body>
+</html>
